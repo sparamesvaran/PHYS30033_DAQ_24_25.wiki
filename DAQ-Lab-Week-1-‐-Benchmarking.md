@@ -1,5 +1,3 @@
-# `DAQ Lab Week 1 - Benchmarking`
-
 * Can you evaluate the latency of the current DAQ system design?
     * i.e. how long does it take for a temperature sample to propagate from the ADC to the receiving DAQ computer?
         * focus on the latency of the processing performed by the Pico micro-controller
