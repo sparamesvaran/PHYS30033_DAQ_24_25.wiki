@@ -1,0 +1,3 @@
+* [Benchmarking Data Acquisition event building network performance for the ATLAS HL-LHC upgrade](https://cds.cern.ch/record/2872107/files/ATL-DAQ-PROC-2023-009.pdf)
+* [Performance of the new DAQ system of the CMS experiment for run-2](https://ieeexplore.ieee.org/document/7543164)
+* [Experience and Performance of Persistent Memory for the DUNE Data Acquisition System](https://cds.cern.ch/record/2746226/files/Experience_and_Performance_of_Persistent_Memory_for_the_DUNE_Data_Acquisition_System.pdf)
